@@ -2,7 +2,7 @@ CAI-StudyChat-Analysis
 REPLICATION PACKAGE: Characterizing Student–AI Interaction Quality and Exploratory Exam-Phase Associations in AI-Assisted Learning
 
 Journal: Cogent Education (Revision Submission ID: 263457186)
-Repository: [insert your GitHub URL]
+Repository: https://github.com/mjnahhal/CAI-StudyChat-Analysis.git
 Overview
 This repository contains the preprocessing scripts, statistical analysis code, merged analytical dataset, and variable definitions used to evaluate the Cognitive Autonomy Index (CAI) and multidimensional student–AI dialogue-act profiles in an undergraduate Artificial Intelligence course (Spring 2025, N = 110 matched students; 9,709 interactions drawn from the 16,851-interaction StudyChat dataset of 203 students). All analyses were conducted in R 4.4.3.
 
